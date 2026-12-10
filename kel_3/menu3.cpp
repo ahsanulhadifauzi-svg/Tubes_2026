@@ -33,35 +33,40 @@ void menu_3(List_parent3 &L_p3) {
 
         switch (pilihan) {
         case 1:
-         cout << "1. Insert PARENT Baru\n";
-            break;
+            cout << "1. Insert PARENT Baru\n";
+            cout << "Masukkan ID PARENT: ";
+            cin >> x_p3.id;
+            cout << "Masukkan Nama PARENT: ";
+            cin >> x_p3.nama;
+            P_p3 = alokasi_parent3(x_p3);
+            insert_last_parent3(L_p3, P_p3);
+            cout << "PARENT berhasil ditambahkan.\n";
         case 2:
         cout << "2. Show List PARENT\n";
-            break;
+            show_list_parent3(L_p3);
         case 3:
         cout << "3. Search PARENT\n";
-            break;
+            search_parent3(L_p3, x_p3.id);
         case 4:
         cout << "4. Add CHILD baru ke dalam PARENT\n";
-            break;
+            add_child_to_parent3(L_p3, x_p3.id, x_c3);
         case 5:
         cout << "5. Show List CHILD dalam PARENT\n";
-            break;
+            show_list_child_in_parent3(L_p3, x_p3.id);
         case 6:
         cout << "6. Search CHILD dalam PARENT\n";
-            break;
+            search_child_in_parent3(L_p3, x_p3.id, x_c3.id);
         case 7:
         cout << "7. Remove CHILD dari PARENT\n";
-            break;
+            remove_child_from_parent3(L_p3, x_p3.id, x_c3.id);
         case 8:
         cout << "8. Delete PARENT\n";
-            break;
+            delete_parent3(L_p3, P_p3);
         case 9:
         cout << "9. Print All\n";
-            break;
+            print_list_parent3(L_p3);
         case 0:
             cout << "Kembali ke menu utama.\n";
-            break;
         default:
             cout << "Pilihan tidak valid.\n";
         }
