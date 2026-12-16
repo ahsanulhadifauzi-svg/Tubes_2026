@@ -12,6 +12,7 @@ void menu_3(List_parent3 &L_p3) {
 
     info_parent3 x_p3;
     info_child3 x_c3;
+    
     create_list_parent3(L_p3);
     create_list_child3(L_c3);
     int pilihan;
